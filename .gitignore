@@ -1,0 +1,6 @@
+toolmanager
+run_tests
+build/
+*.o
+*.log
+.vscode/
